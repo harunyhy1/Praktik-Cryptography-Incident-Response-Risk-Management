@@ -1,0 +1,12 @@
+CHAIN OF CUSTODY LOG
+====================
+Nomor Kasus         : (isi)
+Nama Evidence       : evidence.img (forensic image, 200 MB)
+Sumber              : /dev/sdX (isi device aslinya)
+Dikumpulkan oleh    : (nama kamu)
+Tanggal dikumpulkan : 12 Nov 2026
+Metode              : dd if=/dev/sdX of=~/evidence.img bs=4096 conv=noerror
+Hash MD5            : 87854ae33b9b07e741277b19555115bc
+Hash SHA-256        : 9469510d534f9f38951070b4f3fe7abb7543dabf78385497e52e7613cba1a540
+Lokasi penyimpanan  : /home/kali/evidence.img
+Verifikasi ulang    : 03 Dec 2026 06:20
